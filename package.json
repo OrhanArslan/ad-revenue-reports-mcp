@@ -1,0 +1,56 @@
+{
+  "name": "ad-revenue-reports-mcp",
+  "version": "1.3.2",
+  "description": "MCP server for the Google AdMob API: reports and listings plus create/update tools for apps, ad units and mediation",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "auth": "node dist/index.js auth",
+    "smoke": "tsx scripts/smoke.ts",
+    "e2e": "tsx scripts/e2e.ts",
+    "unit": "tsx scripts/unit.ts",
+    "prepare": "npm run build",
+    "check": "npm run build && npm run unit && npm run smoke && npm run e2e",
+    "prepublishOnly": "npm run check"
+  },
+  "engines": {
+    "node": ">=20.3"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT",
+  "author": "Orhan Arslan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OrhanArslan/ad-revenue-reports-mcp.git"
+  },
+  "homepage": "https://github.com/OrhanArslan/ad-revenue-reports-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/OrhanArslan/ad-revenue-reports-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "admob",
+    "google-admob",
+    "ads",
+    "claude"
+  ],
+  "bin": {
+    "ad-revenue-reports-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ]
+}
